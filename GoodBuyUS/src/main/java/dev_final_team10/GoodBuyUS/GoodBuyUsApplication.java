@@ -23,6 +23,6 @@ public class GoodBuyUsApplication implements CommandLineRunner {
 	// 애플리케이션 실행 시 자동 실행되도록 설정
 	@Override
 	public void run(String... args) throws Exception {
-		excelService.readExcelFileAndSaveToDatabase("code.xlsx");
+		//excelService.readExcelFileAndSaveToDatabase("code.xlsx");
 	}
 }
